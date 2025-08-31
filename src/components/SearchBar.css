@@ -1,0 +1,124 @@
+/* 🌍 SearchBar.css - Responsive, Modern, Interactive */
+
+.searchbar-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+
+/* 🔹 Search Form */
+.searchbar-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 10px 14px;
+  transition: all 0.25s ease-in-out;
+  position: relative;
+}
+
+.searchbar-form:focus-within {
+  box-shadow: 0 8px 24px rgba(0, 120, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* 🔍 Input Field */
+.searchbar-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px 14px 14px 44px; /* Extra left padding for icon */
+  font-size: 16px;
+  border-radius: 10px;
+  background: #f9fbfd;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.searchbar-input:focus {
+  background: #eef6ff;
+  transform: scale(1.01);
+}
+
+/* 🔎 Search Icon */
+.search-icon {
+  position: absolute;
+  left: 18px;
+  font-size: 20px;
+  color: #666;
+  pointer-events: none;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* 🔵 Search Button */
+.searchbar-button {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  outline: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.searchbar-button:hover {
+  background: linear-gradient(135deg, #0056b3, #0041a8);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 91, 187, 0.4);
+}
+
+.searchbar-button:active {
+  transform: translateY(1px);
+}
+
+/* 📱 Tablet View */
+@media (max-width: 768px) {
+  .searchbar-form {
+    flex-direction: row;
+    gap: 8px;
+    padding: 8px 12px;
+  }
+
+  .searchbar-input {
+    font-size: 15px;
+    padding: 12px 12px 12px 40px;
+  }
+
+  .searchbar-button {
+    font-size: 15px;
+    padding: 10px 16px;
+  }
+}
+
+/* 📱 Mobile View */
+@media (max-width: 480px) {
+  .searchbar-form {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .search-icon {
+    top: 22%;
+    left: 14px;
+  }
+
+  .searchbar-input {
+    width: 100%;
+    font-size: 14px;
+    padding: 12px 12px 12px 38px;
+  }
+
+  .searchbar-button {
+    width: 100%;
+    font-size: 14px;
+    padding: 12px;
+  }
+}

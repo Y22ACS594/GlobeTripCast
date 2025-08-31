@@ -1,0 +1,120 @@
+/* Base styles for the body */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container for the entire home page content */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  text-align: center;
+  background-color: #1a202c;
+  color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Hero section styling */
+.hero {
+  width: 100%;
+  max-width: 1200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  padding: 50px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Use imported photo as light background with opacity */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--profile-photo); /* ✅ CSS variable from Home.js */
+  background-size: cover;
+  background-position: center;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+/* Overlay for hero to improve text readability */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* Hero content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  max-width: 600px;
+  margin-bottom: 40px;
+  color: #d1d5db;
+  animation: fadeIn 1.5s ease-in-out 0.5s forwards;
+  opacity: 0;
+}
+
+/* SearchBar and CityCard container */
+.results-section {
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 40px;
+}
+
+.message {
+  font-size: 1.2rem;
+  color: #9ca3af;
+  margin-top: 20px;
+}
+
+.cities-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+  margin-top: 20px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

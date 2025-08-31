@@ -1,0 +1,109 @@
+.weather-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.2s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Header */
+.weather-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.weather-header h2 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.city-info-btn {
+  background: #27ae60;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.city-info-btn:hover {
+  background: #219150;
+}
+
+/* Main Weather */
+.weather-main {
+  text-align: center;
+}
+
+.weather-main h1 {
+  font-size: 2.5rem;
+  margin: 5px 0;
+}
+
+.weather-desc {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.weather-minmax {
+  font-size: 0.95rem;
+  color: #777;
+}
+
+/* Extra Info */
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* Forecast Grid (Pinterest style) */
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.forecast-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.forecast-card:hover {
+  transform: translateY(-3px);
+}
+
+.forecast-date {
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.forecast-temp {
+  font-size: 1rem;
+  margin: 4px 0;
+}
+
+.forecast-desc {
+  font-size: 0.85rem;
+  color: #555;
+}
